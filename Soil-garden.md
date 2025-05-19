@@ -1,0 +1,7 @@
+The foundation of every dream, including colorful flowers, aromatic herbs, or juicy tomatoes, is dirt. Any successful gardening endeavor starts with a healthy soil garden. Growing robust, fruitful plants requires an awareness of soil and how to interact with it, whether you're planting in your backyard or renovating an urban area.
+
+In contrast to hydroponic or container gardening, a soil garden is any garden where plants are rooted directly in the ground. A soil garden is largely dependent on the natural makeup and condition of your current ground soil, as opposed to raised beds or potted plants.
+
+Texas Garden Materials has several types of [soil garden](https://texasgardenmaterials.com/product-category/landscape-materials/soil/) mix, manure compost, topsoil, and more. Visit the Houston landscape supply store for pick-up with a truck or trailer. A TGM representative will assist you with loading the soil onto your truck or trailer. Soil and compost are sold by the cubic yard in bulk. One cubic yard covers about 100 square feet at 2 inches in depth. Also, TGM offers delivery directly to your home or job-site project. Soil or compost delivery is available throughout Houston and surrounding areas. Furthermore, TGM also offers delivery and installation.
+
+One of the most fulfilling methods to cultivate your own food and flowers and establish a connection with nature is to start a soil garden. You'll be well on your way to creating a stunning, useful area that will flourish season after season if you concentrate on soil health and make wise decisions.
